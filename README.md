@@ -18,6 +18,7 @@ The project is meant to run exclusively on a local environment.
 6. Show in practice the Circuit Breaker pattern. (Payment Service - `circuit-breaker` branch)
 7. Show in practice the Rate Limiter pattern. (Payment Service - `rate-limiter` branch)
 8. Show in practice how to Dockerize a whole Application stack and run it with `docker compose`.
+
 ## Running with Docker
 In order to create a docker image and run it locally, execute the following commands:
 ```
