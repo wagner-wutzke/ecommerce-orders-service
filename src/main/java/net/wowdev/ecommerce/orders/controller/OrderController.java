@@ -3,6 +3,7 @@ package net.wowdev.ecommerce.orders.controller;
 import jakarta.validation.Valid;
 import java.net.URI;
 import java.util.UUID;
+import io.opentelemetry.api.trace.Span;
 import net.wowdev.ecommerce.domain.dto.OrderDTO;
 import net.wowdev.ecommerce.orders.service.OrderNotFoundException;
 import net.wowdev.ecommerce.orders.service.OrderService;
@@ -39,6 +40,10 @@ public class OrderController {
   @PostMapping
   public ResponseEntity<OrderDTO> create(@Valid @RequestBody final OrderDTO order) {
     OrderDTO created = service.create(order);
+    Span.current().setAttribute("order.id", created.getId().toString());
+    if (created.getOrderNumber() != null) {
+      Span.current().setAttribute("order.number", created.getOrderNumber());
+    }
     return ResponseEntity.created(URI.create("/api/v1/orders/" + created.getId())).body(created);
   }
 
