@@ -49,3 +49,5 @@ build/
 /data/orders-db.trace.db
 /volumes/
 /.idea/kubernetes-settings.xml
+/data/
+/.codex/
