@@ -1,5 +1,7 @@
 # microservice-ecommerce-orders
 
+⚠️ **To get to the parent project, click [here](https://github.com/wagner-wutzke/ecommerce-backend).**
+
 ## Introduction
 This is a Spring Boot microservice project for the **eCommerce Orders Backend Service**.\
 The service offers RESTful endpoints for incoming CRUD operations from the outside.\
@@ -103,3 +105,4 @@ The POST body can be this one:
   "paymentMethodId": "60000010-6010-6010-6010-600000000010"
 }
 ```
+⚠️ **To get to the parent project, click [here](https://github.com/wagner-wutzke/ecommerce-backend).**
